@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Claude Branching Panels
-// @namespace    https://github.com/YOUR_USERNAME/claude-branching-panels
+// @namespace    https://github.com/danielwanger/claude-branching-panels
 // @version      0.2.0
 // @description  Select text in a claude.ai response to open a side panel and continue that thought as a separate sub-thread, without losing your place in the main conversation.
 // @match        https://claude.ai/*
